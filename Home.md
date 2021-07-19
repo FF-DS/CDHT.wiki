@@ -2,7 +2,7 @@
 ***
 
 
-##### Our Workflow
+##  Our Workflow
 
 The code changes you commit should tie back to a task on Trello. If that is not the case, please create a task.
 
@@ -100,4 +100,4 @@ The reviewers should review the PR in **24 hours** and leave their comments. Not
 5. Push to remote master: 
     * `git push`
 
-:thumbsup:
+Thanks :thumbsup:

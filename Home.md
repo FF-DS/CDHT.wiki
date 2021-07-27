@@ -101,4 +101,4 @@ The reviewers should review the PR in **24 hours** and leave their comments. Not
     * `git push`
 
 This work-flow is taken from [TrackSym wiki Page](https://github.com/RealEskalate/TrackSym/wiki/Development-Workflow-with-Git-and-Github)
-Thanks :thumbsup:
+....thanks :thumbsup:

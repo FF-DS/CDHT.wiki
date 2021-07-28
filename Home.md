@@ -100,5 +100,5 @@ The reviewers should review the PR in **24 hours** and leave their comments. Not
 5. Push to remote master: 
     * `git push`
 
-This work-flow is taken from [trackSym wiki page](https://github.com/RealEskalate/TrackSym/wiki/Development-Workflow-with-Git-and-Github)
+This workflow is taken from [TrackSym wiki page](https://github.com/RealEskalate/TrackSym/wiki/Development-Workflow-with-Git-and-Github)
 ....thanks :thumbsup:
